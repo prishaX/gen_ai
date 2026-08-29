@@ -1,21 +1,45 @@
 print(10)
-print(3 + 2)   # addition(+)
-print(3 - 2)   # subtraction(-)
-print(3 * 2)   # multiplication(*)
-print(3 / 2)   # division(/)
-print(3 ** 2)  # exponential(**)
-print(3 % 2)   # modulus(%)
-print(3 // 2)  # Floor division operator(//)
+print(3 + 2)   
+print(3 - 2)   
+print(3 * 2)   
+print(3 / 2)   
+print(3 ** 2)   #exponentiation
+print(3 % 2)   
+print(3 // 2)  #gives int division
 
-# Checking data types
+print(type(10))                  
+print(type(1 + 3j))           
+print(type('Asabeneh'))         
+print(type([1, 2, 3]))           
+print(type({'name':'Asabeneh'})) 
+print(type({9.8, 3.14, 2.7}))    
+print(type((9.8, 3.14, 2.7)))    
+print(type(3 == 3))             
+print(type(3 >= 3))             
 
-print(type(10))                  # Int
-print(type(3.14))                # Float
-print(type(1 + 3j))              # Complex
-print(type('Asabeneh'))          # String
-print(type([1, 2, 3]))           # List
-print(type({'name':'Asabeneh'})) # Dictionary
-print(type({9.8, 3.14, 2.7}))    # Set
-print(type((9.8, 3.14, 2.7)))    # Tuple
-print(type(3 == 3))              # Bool
-print(type(3 >= 3))              # Bool
+len('hello world!') #also counts spaces
+
+#method of taking input
+first_name = input('Enter your name:') #takes input from user
+print('First name:', first_name) 
+print('Length of your first name:', len(first_name))
+
+print(not 3 > 2)     # False - because 3 > 2 is true, then not True gives False
+print(not True)      # False - Negation, the not operator turns true to false
+print(not False)     # True
+print(not not True)  # True
+print(not not False) # False
+
+multiline_string = '''I am a teacher and enjoy teaching.
+I didn't find anything as rewarding as empowering people.
+That is why I created 30 days of python.'''
+print(multiline_string)
+
+# Another way of doing the same thing
+multiline_string = """I am a teacher and enjoy teaching.
+I didn't find anything as rewarding as empowering people.
+That is why I created 30 days of python."""
+print(multiline_string)
+
+
+
