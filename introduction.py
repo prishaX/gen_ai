@@ -2,7 +2,7 @@ print(10)
 print(3 + 2)   
 print(3 - 2)   
 print(3 * 2)   
-print(3 / 2)   
+print(3 / 2)   #gives float division
 print(3 ** 2)   #exponentiation
 print(3 % 2)   
 print(3 // 2)  #gives int division
