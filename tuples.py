@@ -8,7 +8,6 @@ empty_tuple=tuple()
 tp1=('item1', 'item2', 'item3') #tuple with 3 items
 fruits=('banana', 'orange', 'mango', 'lemon') #tuple with 4 items
 print('length of fruits tuple: ', len(fruits))
-
 #here also zero indexing
 print('First fruit: ', fruits[0]) # Accessing the first item in the tuple
 
